@@ -1,9 +1,23 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>taskmanager</title>
-    </head>
-    <body>
-        <h1>taskの管理</h1>
-    </body>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>課題管理ツール</title>
+</head>
+<body>
+    <h1>課題登録フォーム</h1>
+    <form>
+        <label for="task-name">課題名:</label>
+        <input type="text" id="task-name" name="task-name">
+
+        <label for="due-date">提出期限:</label>
+        <input type="date" id="due-date" name="due-date">
+
+        <label for="details">詳細:</label>
+        <textarea id="details" name="details"></textarea>
+
+        <button type="submit">登録</button>
+    </form>
+</body>
 </html>
